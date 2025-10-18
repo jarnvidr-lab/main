@@ -38,7 +38,7 @@ Ex-QA & Automated Testing Engineer, now building, automating, and experimenting 
 
 - [LinkedIn](https://www.linkedin.com/in/michael-p-dempsey/)
 - [Website](https://jarnvidrcrafts.ie)
-- **Email:** michael@mdempsey
+- **Email:** michael@mdempsey.com
 
 ---
 
